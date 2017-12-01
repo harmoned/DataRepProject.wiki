@@ -1,4 +1,7 @@
-Welcome to the DataRepProject wiki!
+Welcome to my DataRepProject wiki!
 
 
-![dgho](https://ibb.co/dGRvcw)
+[Image](https://ibb.co/dGRvcw)
+
+
+[IMAGE 2](https://ibb.co/f9MNPb)
